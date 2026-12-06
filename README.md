@@ -149,3 +149,7 @@ For full details on TR-069, TR-369 USP MQTT telemetry, and SIP voice VLAN config
 ## License
 
 Educational and research use only. All trademarks belong to their respective owners.
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
